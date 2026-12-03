@@ -8,7 +8,7 @@ The aim of this repository is to share Iot Occupancy System and Panic Button for
 
 ##  1. Autor e Instituição
 
-* **Luciana Mieko Hassunuma** — FCI / Universidade Presbiteriana Mackenzie (UPM) — 
+* **Luciana Mieko** — FCI / Universidade Presbiteriana Mackenzie (UPM) — 
 
 ---
 
